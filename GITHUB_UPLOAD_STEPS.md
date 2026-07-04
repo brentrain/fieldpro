@@ -16,7 +16,7 @@ You have:
 Open your terminal in the project folder and run:
 
 ```bash
-cd /Users/home/Desktop/fieldpro/fieldpro
+cd /Users/home/Desktop/kuvlo/kuvlo
 git add .
 ```
 
@@ -59,7 +59,7 @@ If you're asked for credentials:
 If you want to do it all in one go:
 
 ```bash
-cd /Users/home/Desktop/fieldpro/fieldpro
+cd /Users/home/Desktop/kuvlo/kuvlo
 git add .
 git commit -m "Add invoice email/text sending, client editing, and database setup scripts"
 git push origin main

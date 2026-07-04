@@ -1,6 +1,6 @@
 # Database Schema
 
-This document outlines the database tables required for FieldPro to function properly.
+This document outlines the database tables required for Kuvlo to function properly.
 
 ## Required Tables
 

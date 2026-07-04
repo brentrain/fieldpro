@@ -1,4 +1,4 @@
--- FieldPro Database Setup Script
+-- Kuvlo Database Setup Script
 -- Run this in your Supabase SQL Editor to create all required tables
 
 -- 1. Create company_profiles table

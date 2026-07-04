@@ -48,7 +48,7 @@ CREATE POLICY "Allow all operations on clients"
 
 ## Step 5: Refresh Your App
 
-1. Go back to your FieldPro app
+1. Go back to your Kuvlo app
 2. **Hard refresh** the page (Cmd/Ctrl + Shift + R)
 3. Try creating an invoice again
 

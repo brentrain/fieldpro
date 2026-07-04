@@ -272,7 +272,7 @@ export default function AuthPage() {
               FP
             </span>
           </div>
-          <h1 className="mt-4 text-2xl font-bold text-white">FieldPro</h1>
+          <h1 className="mt-4 text-2xl font-bold text-white">Kuvlo</h1>
           <p className="mt-2 text-sm text-white/80">
             {isPasswordResetMode
               ? "Set your new password"

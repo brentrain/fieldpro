@@ -106,12 +106,12 @@ export async function GET() {
         <ul>
           ${listItemsHtml}
         </ul>
-        <p style="font-size: 12px; color: #666;">Sent by FieldPro.</p>
+        <p style="font-size: 12px; color: #666;">Sent by Kuvlo.</p>
       </div>
     `;
 
     const { error: emailError } = await resend.emails.send({
-      from: "FieldPro <noreply@yourdomain.com>",
+      from: "Kuvlo <noreply@yourdomain.com>",
       to: [notifyEmail],
       subject: `Today's jobs (${jobs.length})`,
       html,

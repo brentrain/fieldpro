@@ -1,4 +1,4 @@
-# FieldPro Setup Instructions
+# Kuvlo Setup Instructions
 
 ## Database Setup
 

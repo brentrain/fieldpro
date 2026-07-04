@@ -78,7 +78,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                   </div>
                   <div>
                     <div className="text-sm font-semibold tracking-tight text-slate-50">
-                      FieldPro
+                      Kuvlo
                     </div>
                     <div className="text-[11px] text-slate-300">
                       Solo service ops, simplified.
@@ -130,7 +130,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             {/* Footer */}
             <footer className="border-t border-slate-900/60 bg-slate-950/80">
               <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 text-[11px] text-slate-400">
-                <span>FieldPro · Simple field service CRM</span>
+                <span>Kuvlo · Simple field service CRM</span>
                 <span>v0.1 • Early access</span>
               </div>
             </footer>
